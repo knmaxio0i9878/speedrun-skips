@@ -1,0 +1,10 @@
+Checking connection to Arbitrum Sepolia...
+Connected to Arbitrum Sepolia!
+Deploying the Stylus contract using cargo stylus...
+Stylus contract deployed successfully!
+Transaction hash: 0x646cc5a0ac45be05f22a5b11e7f1a70389de8d2585d80dd23cc9bab6ec3f1e96
+Contract address: 0xbf0fcbea14439956b4c71f2fc00d7286f216ce74
+Generating ABI for the deployed contract...
+ABI generated successfully and saved to stylus-contract.abi
+Deployment info saved to build/stylus-deployment-info.json
+Deployment completed successfully on Arbitrum Sepolia!
